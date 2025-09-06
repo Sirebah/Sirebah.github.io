@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Siré Bah</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <nav class="navbar">
+        <div class="logo">SIRÉ BAH</div>
+        <ul class="nav-links">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#projects">Projets</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- SECTION ACCUEIL -->
+    <section id="accueil" class="hero">
+      <div class="hero-text">
+        <h1>Bienvenue, je suis <span>Siré Bah</span></h1>
+        <p>Développeur passionné en Java, Web et Backend.</p>
+        <button id="btnProjects">Voir mes projets</button>
+      </div>
+      <div class="hero-img">
+        <img src="img/globe.jpg" alt="Image d'accueil" />
+      </div>
+    </section>
+
+    <!-- SECTION À PROPOS -->
+    <section id="about" class="about">
+      <h2>À propos</h2>
+      <div class="about-container">
+        <div class="about-text">
+          <p>Je suis Siré Bah, développeur passionné en Java, Web et Backend.</p>
+          <p>
+            Actuellement développeur logiciel Java Spring chez WebbFontaine,
+            j’aime résoudre des problèmes et concevoir des solutions robustes.
+          </p>
+          <a class="btn" href="https://drive.google.com/file/d/1kygZMy9jVVKFNrY849wWdwKzgN773_KD/view?usp=sharing" target="_blank">📄 Voir mon CV</a>
+        </div>
+        <div class="about-img">
+          <img src="img/sire_image.jpeg" alt="Photo de Siré Bah" />
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <h2>Mes Projets</h2>
+      <div class="project-grid">
+        <div class="project-card">
+          <h3>📚 Gestion de librairie</h3>
+          <p>
+            Développé en JavaFX et MySQL, ce projet permet de gérer facilement
+            une librairie avec des fonctionnalités complètes.
+          </p>
+          <button class="btn-info" data-project="librairie">Détails</button>
+        </div>
+        <div class="project-card">
+          <h3>📦 Gestion de stock</h3>
+          <p>
+            Réalisé avec Java et Spring Boot pour automatiser la gestion des
+            stocks d’entreprise.
+          </p>
+          <button class="btn-info" data-project="stock">Détails</button>
+        </div>
+      </div>
+    </section>
+
+ 
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>📧 Email : <a href="mailto:bahsire1@gmail.com">bahsire1@gmail.com</a></p>
+
+  <form class="contact-form" id="contactForm">
+    <div class="form-group">
+      <label for="name">Nom</label>
+      <input type="text" id="name" name="name" placeholder="Votre nom" required />
+    </div>
+    <div class="form-group">
+      <label for="email">Adresse Email</label>
+      <input type="email" id="email" name="email" placeholder="Votre email" required />
+    </div>
+    <div class="form-group">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Votre message..." required></textarea>
+    </div>
+    <button type="submit" class="btn-submit">📩 Envoyer</button>
+  </form>
+</section>
+
+
+    <footer>
+      <p>© 2025 Siré Bah - Tous droits réservés</p>
+    </footer>
+
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <span id="closeModal" class="close">&times;</span>
+        <h3 id="modalTitle"></h3>
+        <p id="modalText"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
